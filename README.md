@@ -49,32 +49,35 @@ Link: https://www.quickchat.ai/
 16. Puzzle: Build an AI-powered knowledge base for your team and customers
 Link: https://www.puzzlelabs.ai/
 
-17. Soundraw: Stop searching for the song you need. Create it.
+17. Remio: Local-first AI memory and knowledge base desktop app for personal context retrieval.
+Link: https://remio.ai/
+
+18. Soundraw: Stop searching for the song you need. Create it.
 Link: https://soundraw.io/
 
-18. Cleanup: Remove any wanted object, defect, people, or text from your pictures in seconds
+19. Cleanup: Remove any wanted object, defect, people, or text from your pictures in seconds
 Link: https://cleanup.pictures/
 
-19. Resumeworded: Improve your resume and LinkedIn profile
+20. Resumeworded: Improve your resume and LinkedIn profile
 Link:  https://lnkd.in/d9EurcnX
 
-20. Looka: Design your own beautiful brand
+21. Looka: Design your own beautiful brand
 Link: https://looka.com/
 
-21. theresanaiforthat: Comprehensive database of AIs available for every task
+22. theresanaiforthat: Comprehensive database of AIs available for every task
 Link: https://lnkd.in/dKhqaaF3
 
-22. Synthesia: Create AI videos by simply typing in text.
+23. Synthesia: Create AI videos by simply typing in text.
 Link: https://www.synthesia.io/
 
-23. descript: New way to make video and podcasts
+24. descript: New way to make video and podcasts
 Link: https://lnkd.in/d_Kdj35E
 
-24. Otter: Capture and share insights from your meetings
+25. Otter: Capture and share insights from your meetings
 Link: https://otter.ai/
 
-25. Inkforall: AI content (Generation, Optimization, Performance) 
+26. Inkforall: AI content (Generation, Optimization, Performance) 
 Link: https://inkforall.com/
 
-26. Thundercontent: Generate Content with AI
+27. Thundercontent: Generate Content with AI
 Link: https://lnkd.in/djFxMZsZ
