@@ -78,3 +78,5 @@ Link: https://inkforall.com/
 
 26. Thundercontent: Generate Content with AI
 Link: https://lnkd.in/djFxMZsZ
+27. LobbyClip: Turn two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid 480p/720p MP4 generation.
+Link: https://www.lobbyclip.com/
